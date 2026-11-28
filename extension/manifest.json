@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Shorts-Sperre",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Blockiert YouTube Shorts und begrenzt die YouTube-Zeit. Freigabe nur mit Eltern-Passwort.",
   "permissions": [
     "declarativeNetRequest",
@@ -72,5 +72,8 @@
         ]
       }
     }
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self';"
   }
 }
