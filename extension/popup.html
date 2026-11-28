@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<style>
+  body { font: 14px system-ui, sans-serif; width: 260px; margin: 14px; color: #222; }
+  h1 { font-size: 16px; margin: 0 0 8px; }
+  .status { padding: 8px; border-radius: 6px; margin-bottom: 10px; }
+  .on { background: #fde8e8; } .off { background: #e6f6e6; }
+  input, select, button { width: 100%; box-sizing: border-box; margin-top: 6px; padding: 6px; font: inherit; }
+  .err { color: #b00020; min-height: 1.2em; margin-top: 6px; }
+  .hidden { display: none; }
+  .info { color: #555; font-size: 12px; margin-bottom: 8px; }
+</style>
+</head>
+<body>
+  <h1>Shorts-Sperre</h1>
+  <div id="status" class="status on">Lädt …</div>
+  <div id="info" class="info"></div>
+
+  <div id="unlockForm" class="hidden">
+    <input id="pw" type="password" placeholder="Eltern-Passwort" autocomplete="off">
+    <select id="minutes"></select>
+    <button id="unlock">Freigeben (Shorts + Zeitlimit)</button>
+  </div>
+  <button id="lock" class="hidden">Sofort wieder sperren</button>
+  <div id="err" class="err"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

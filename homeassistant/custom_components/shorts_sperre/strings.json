@@ -1,0 +1,75 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Set up Shorts-Sperre",
+        "description": "Name of the device or child. Afterwards, the device's “API path” sensor shows the path the extension needs.",
+        "data": {
+          "name": "Name"
+        }
+      }
+    }
+  },
+  "entity": {
+    "switch": {
+      "limit_enabled": {
+        "name": "Time limit enabled"
+      },
+      "hours_enabled": {
+        "name": "Allowed hours enabled"
+      },
+      "shorts_allowed": {
+        "name": "Allow Shorts"
+      },
+      "youtube_blocked": {
+        "name": "Block YouTube now"
+      },
+      "free_mode": {
+        "name": "Unlock everything"
+      }
+    },
+    "number": {
+      "daily_minutes": {
+        "name": "Daily limit Mon–Fri"
+      },
+      "weekend_minutes": {
+        "name": "Daily limit Sat/Sun"
+      },
+      "bonus_minutes": {
+        "name": "Bonus time today"
+      }
+    },
+    "time": {
+      "allowed_from": {
+        "name": "Allowed from"
+      },
+      "allowed_to": {
+        "name": "Allowed until"
+      }
+    },
+    "sensor": {
+      "used_today": {
+        "name": "Used today"
+      },
+      "remaining_today": {
+        "name": "Remaining today"
+      },
+      "status": {
+        "name": "Status",
+        "state": {
+          "aktiv": "Active",
+          "freigegeben": "Unlocked",
+          "limit": "Limit reached",
+          "uhrzeit": "Outside allowed hours",
+          "gesperrt": "Blocked"
+        }
+      },
+      "last_seen": {
+        "name": "Last seen"
+      },
+      "api_path": {
+        "name": "API path"
+      }
+    }
+  }
+}

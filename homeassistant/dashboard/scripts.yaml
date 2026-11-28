@@ -1,0 +1,30 @@
+# In configuration.yaml unter "script:" einfügen (oder als Package laden).
+# Entitäts-IDs passen zu einem Gerät namens "Kinder-PC" in deutscher HA-Oberfläche.
+youtube_plus_15:
+  alias: YouTube +15 Minuten
+  icon: mdi:timer-plus-outline
+  sequence:
+    - action: number.set_value
+      target: { entity_id: number.kinder_pc_extrazeit_heute }
+      data: { value: "{{ [states('number.kinder_pc_extrazeit_heute') | int(0) + 15, 240] | min }}" }
+youtube_plus_30:
+  alias: YouTube +30 Minuten
+  icon: mdi:timer-plus
+  sequence:
+    - action: number.set_value
+      target: { entity_id: number.kinder_pc_extrazeit_heute }
+      data: { value: "{{ [states('number.kinder_pc_extrazeit_heute') | int(0) + 30, 240] | min }}" }
+youtube_aus:
+  alias: YouTube aus
+  icon: mdi:youtube-tv
+  sequence:
+    - action: switch.turn_off
+      target: { entity_id: switch.kinder_pc_alles_freigeben }
+    - action: switch.turn_on
+      target: { entity_id: switch.kinder_pc_youtube_sofort_sperren }
+youtube_an:
+  alias: YouTube wieder an
+  icon: mdi:youtube
+  sequence:
+    - action: switch.turn_off
+      target: { entity_id: switch.kinder_pc_youtube_sofort_sperren }

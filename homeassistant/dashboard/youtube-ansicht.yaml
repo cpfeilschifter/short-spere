@@ -1,0 +1,53 @@
+# Dashboard bearbeiten → ⋮ → Raw-Konfigurationseditor → unter "views:" einfügen
+# (oder neues Dashboard anlegen und diesen Block als einzige View nutzen).
+title: YouTube
+path: youtube
+icon: mdi:youtube
+cards:
+  - type: tile
+    entity: sensor.kinder_pc_status
+    name: Status
+  - type: glance
+    title: Heute
+    entities:
+      - entity: sensor.kinder_pc_heute_genutzt
+        name: Genutzt
+      - entity: sensor.kinder_pc_heute_ubrig
+        name: Übrig
+      - entity: number.kinder_pc_extrazeit_heute
+        name: Extrazeit
+  - type: grid
+    columns: 2
+    square: false
+    cards:
+      - type: button
+        name: +15 Min
+        icon: mdi:timer-plus-outline
+        tap_action: { action: perform-action, perform_action: script.youtube_plus_15 }
+      - type: button
+        name: +30 Min
+        icon: mdi:timer-plus
+        tap_action: { action: perform-action, perform_action: script.youtube_plus_30 }
+      - type: button
+        name: YouTube aus
+        icon: mdi:youtube-tv
+        tap_action:
+          action: perform-action
+          perform_action: script.youtube_aus
+          confirmation: { text: "YouTube jetzt sperren?" }
+      - type: button
+        name: YouTube an
+        icon: mdi:youtube
+        tap_action: { action: perform-action, perform_action: script.youtube_an }
+  - type: entities
+    title: Einstellungen
+    entities:
+      - switch.kinder_pc_alles_freigeben
+      - switch.kinder_pc_shorts_erlauben
+      - switch.kinder_pc_zeitlimit_aktiv
+      - number.kinder_pc_tageslimit_mo_fr
+      - number.kinder_pc_tageslimit_sa_so
+      - switch.kinder_pc_uhrzeitfenster_aktiv
+      - time.kinder_pc_erlaubt_ab
+      - time.kinder_pc_erlaubt_bis
+      - sensor.kinder_pc_zuletzt_gemeldet

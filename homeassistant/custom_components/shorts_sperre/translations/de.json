@@ -1,0 +1,75 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Shorts-Sperre einrichten",
+        "description": "Name des Geräts bzw. Kindes. Nach dem Anlegen findest du beim Gerät den Sensor „API-Pfad“ – den brauchst du für die Erweiterung.",
+        "data": {
+          "name": "Name"
+        }
+      }
+    }
+  },
+  "entity": {
+    "switch": {
+      "limit_enabled": {
+        "name": "Zeitlimit aktiv"
+      },
+      "hours_enabled": {
+        "name": "Uhrzeitfenster aktiv"
+      },
+      "shorts_allowed": {
+        "name": "Shorts erlauben"
+      },
+      "youtube_blocked": {
+        "name": "YouTube sofort sperren"
+      },
+      "free_mode": {
+        "name": "Alles freigeben"
+      }
+    },
+    "number": {
+      "daily_minutes": {
+        "name": "Tageslimit Mo–Fr"
+      },
+      "weekend_minutes": {
+        "name": "Tageslimit Sa/So"
+      },
+      "bonus_minutes": {
+        "name": "Extrazeit heute"
+      }
+    },
+    "time": {
+      "allowed_from": {
+        "name": "Erlaubt ab"
+      },
+      "allowed_to": {
+        "name": "Erlaubt bis"
+      }
+    },
+    "sensor": {
+      "used_today": {
+        "name": "Heute genutzt"
+      },
+      "remaining_today": {
+        "name": "Heute übrig"
+      },
+      "status": {
+        "name": "Status",
+        "state": {
+          "aktiv": "Aktiv",
+          "freigegeben": "Freigegeben",
+          "limit": "Limit erreicht",
+          "uhrzeit": "Außerhalb der Uhrzeit",
+          "gesperrt": "Gesperrt"
+        }
+      },
+      "last_seen": {
+        "name": "Zuletzt gemeldet"
+      },
+      "api_path": {
+        "name": "API-Pfad"
+      }
+    }
+  }
+}

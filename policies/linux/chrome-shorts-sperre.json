@@ -1,0 +1,20 @@
+{
+  "ExtensionInstallForcelist": [
+    "EXTENSION_ID_CHROME;https://clients2.google.com/service/update2/crx"
+  ],
+  "DeveloperToolsAvailability": 2,
+  "IncognitoModeAvailability": 1,
+  "BrowserGuestModeEnabled": false,
+  "BrowserAddPersonEnabled": false,
+  "3rdparty": {
+    "extensions": {
+      "EXTENSION_ID_CHROME": {
+        "passwordSha256": "HASH_HIER_EINTRAGEN",
+        "maxUnlockMinutes": 60,
+        "dailyYoutubeMinutes": 60,
+        "weekendYoutubeMinutes": 120,
+        "allowedHours": "07:00-20:00"
+      }
+    }
+  }
+}

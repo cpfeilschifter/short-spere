@@ -1,0 +1,24 @@
+{
+  "policies": {
+    "ExtensionSettings": {
+      "shorts-sperre@pfeilschifter.local": {
+        "installation_mode": "force_installed",
+        "install_url": "file:///opt/shorts-sperre/shorts-sperre.xpi"
+      }
+    },
+    "DisableDeveloperTools": true,
+    "DisablePrivateBrowsing": true,
+    "3rdparty": {
+      "Extensions": {
+        "shorts-sperre@pfeilschifter.local": {
+          "passwordSha256": "HASH_HIER_EINTRAGEN",
+          "maxUnlockMinutes": 60,
+          "dailyYoutubeMinutes": 60,
+          "weekendYoutubeMinutes": 120,
+          "allowedHours": "07:00-20:00"
+        }
+      }
+    },
+    "BlockAboutConfig": true
+  }
+}

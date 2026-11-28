@@ -1,0 +1,13 @@
+Windows Registry Editor Version 5.00
+
+; Sperrt YouTube komplett in Edge und Chrome, damit nur Firefox (mit Shorts-Sperre) bleibt
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Edge\URLBlocklist]
+"1"="youtube.com"
+"2"="youtube-nocookie.com"
+"3"="youtu.be"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Google\Chrome\URLBlocklist]
+"1"="youtube.com"
+"2"="youtube-nocookie.com"
+"3"="youtu.be"

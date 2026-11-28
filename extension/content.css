@@ -1,0 +1,17 @@
+/* Nur aktiv, solange <html class="sb-on"> gesetzt ist (also nicht entsperrt). */
+html.sb-on ytd-reel-shelf-renderer,
+html.sb-on ytd-rich-shelf-renderer[is-shorts],
+html.sb-on ytd-rich-section-renderer:has(ytd-rich-shelf-renderer[is-shorts]),
+html.sb-on ytd-rich-item-renderer:has(a[href^="/shorts/"]),
+html.sb-on ytd-video-renderer:has(a[href^="/shorts/"]),
+html.sb-on ytd-grid-video-renderer:has(a[href^="/shorts/"]),
+html.sb-on ytd-compact-video-renderer:has(a[href^="/shorts/"]),
+html.sb-on grid-shelf-view-model:has(a[href^="/shorts/"]),
+html.sb-on ytm-shorts-lockup-view-model,
+html.sb-on ytm-reel-shelf-renderer,
+html.sb-on ytd-guide-entry-renderer:has(a[title="Shorts"]),
+html.sb-on ytd-mini-guide-entry-renderer[aria-label="Shorts"],
+html.sb-on yt-tab-shape[tab-title="Shorts"],
+html.sb-on ytm-pivot-bar-item-renderer:has(.pivot-shorts) {
+  display: none !important;
+}

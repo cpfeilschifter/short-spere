@@ -1,0 +1,29 @@
+{
+  "type": "object",
+  "properties": {
+    "passwordSha256": {
+      "type": "string",
+      "description": "SHA-256 (hex, klein) von 'shorts-sperre:' + Eltern-Passwort"
+    },
+    "maxUnlockMinutes": {
+      "type": "integer",
+      "description": "Maximale Entsperrdauer pro Freigabe in Minuten (Standard 60)"
+    },
+    "dailyYoutubeMinutes": {
+      "type": "integer",
+      "description": "Tägliches YouTube-Budget in Minuten (weglassen = unbegrenzt)"
+    },
+    "weekendYoutubeMinutes": {
+      "type": "integer",
+      "description": "Budget für Samstag/Sonntag (weglassen = wie dailyYoutubeMinutes)"
+    },
+    "allowedHours": {
+      "type": "string",
+      "description": "Erlaubtes Zeitfenster, z. B. '07:00-20:00' (weglassen = immer)"
+    },
+    "haUrl": {
+      "type": "string",
+      "description": "Home-Assistant-Endpunkt, z. B. http://homeassistant.local:8123/api/shorts_sperre/<token>"
+    }
+  }
+}
