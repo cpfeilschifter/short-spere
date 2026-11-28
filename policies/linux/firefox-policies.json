@@ -8,6 +8,11 @@
       "*": {
         "installation_mode": "blocked",
         "blocked_install_message": "Erweiterungen sind auf diesem PC gesperrt."
+      },
+      "uBlock0@raymondhill.net": {
+        "installation_mode": "force_installed",
+        "install_url": "https://addons.mozilla.org/firefox/downloads/latest/ublock-origin/latest.xpi",
+        "private_browsing": true
       }
     },
     "DisableDeveloperTools": true,

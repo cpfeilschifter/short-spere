@@ -65,6 +65,9 @@ pol.setdefault("ExtensionSettings", {})[e["EXT_ID"]] = {
     "installation_mode": "force_installed", "install_url": e["XPI_URL"]}
 pol["ExtensionSettings"]["*"] = {"installation_mode": "blocked",
     "blocked_install_message": "Erweiterungen sind auf diesem PC gesperrt."}
+pol["ExtensionSettings"]["uBlock0@raymondhill.net"] = {"installation_mode": "force_installed",
+    "install_url": "https://addons.mozilla.org/firefox/downloads/latest/ublock-origin/latest.xpi",
+    "private_browsing": True}
 pol["DisableDeveloperTools"] = True
 pol["DisablePrivateBrowsing"] = True
 pol["BlockAboutConfig"] = True

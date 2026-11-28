@@ -39,7 +39,7 @@ Browser-Erweiterung (Chrome, Edge, Firefox – unter Windows, Linux und macOS). 
    | Linux | `policies/linux/firefox-policies.json` | `/etc/firefox/policies/policies.json`, xpi nach `/opt/shorts-sperre/` |
 4. **Browser neu starten und prüfen:** `chrome://policy` / `edge://policy` / `about:policies`. In der Erweiterungsliste sollte „Von deiner Organisation verwaltet“ stehen.
 
-Die Richtlinien sperren außerdem die Installation anderer Erweiterungen und schalten Entwicklertools, Inkognito/InPrivate, Gastmodus und neue Profile ab, damit sich die Sperre nicht umgehen lässt.
+Die Richtlinien installieren außerdem den Werbeblocker uBlock Origin fest, sperren die Installation anderer Erweiterungen und schalten Entwicklertools, Inkognito/InPrivate, Gastmodus und neue Profile ab, damit sich die Sperre nicht umgehen lässt.
 
 ## Bekannte Lücken
 - **Andere Browser:** Chrome lässt sich ohne Admin-Rechte pro Benutzer installieren. Unter Windows andere Browser über Microsoft Family Safety oder AppLocker sperren, unter Linux z. B. per `noexec` auf `/home`.
