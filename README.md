@@ -52,7 +52,7 @@ Die Richtlinien schalten außerdem Entwicklertools, Inkognito/InPrivate, Gastmod
 
 Steuerung über Home Assistant: Tageslimits, Extrazeit, Uhrzeiten, „YouTube sofort sperren“, „Shorts erlauben“, „Alles freigeben“. Dazu gibt es die Sensoren „Heute genutzt“, „Heute übrig“, „Status“ und „Zuletzt gemeldet“. Die Erweiterung gleicht sich jede Minute ab. Ist Home Assistant nicht erreichbar, gelten die zuletzt geholten Werte weiter (maximal 12 h, danach die Werte aus der Richtlinie).
 
-1. Über HACS: HACS → ⋮ → Benutzerdefinierte Repositories → `https://github.com/cpfeilschifter/shorts-sperre`, Typ „Integration“ → „Shorts-Sperre“ herunterladen → Home Assistant neu starten. (Alternativ den Ordner `custom_components/shorts_sperre` nach `/config/custom_components/` kopieren.)
+1. Über HACS: HACS → ⋮ → Benutzerdefinierte Repositories → `https://github.com/cpfeilschifter/short-spere`, Typ „Integration“ → „Shorts-Sperre“ herunterladen → Home Assistant neu starten. (Alternativ den Ordner `custom_components/shorts_sperre` nach `/config/custom_components/` kopieren.)
 2. Einstellungen → Geräte & Dienste → Integration hinzufügen → **Shorts-Sperre** → Namen vergeben (z. B. „Kinder-PC“).
 3. Beim neuen Gerät unter „Diagnose“ den Sensor **API-Pfad** öffnen (`/api/shorts_sperre/…`).
 4. Auf dem Kinder-PC `sudo ./tools/install-linux.sh …` erneut ausführen und als Home-Assistant-Adresse eingeben: `http://<IP-von-HA>:8123` + API-Pfad.

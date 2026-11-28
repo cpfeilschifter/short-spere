@@ -6,9 +6,9 @@
   "dependencies": [
     "http"
   ],
-  "documentation": "https://github.com/cpfeilschifter/shorts-sperre",
+  "documentation": "https://github.com/cpfeilschifter/short-spere",
   "iot_class": "local_push",
   "requirements": [],
   "version": "1.0.0",
-  "issue_tracker": "https://github.com/cpfeilschifter/shorts-sperre/issues"
+  "issue_tracker": "https://github.com/cpfeilschifter/short-spere/issues"
 }
