@@ -63,6 +63,8 @@ except Exception:
 pol = data.setdefault("policies", {})
 pol.setdefault("ExtensionSettings", {})[e["EXT_ID"]] = {
     "installation_mode": "force_installed", "install_url": e["XPI_URL"]}
+pol["ExtensionSettings"]["*"] = {"installation_mode": "blocked",
+    "blocked_install_message": "Erweiterungen sind auf diesem PC gesperrt."}
 pol["DisableDeveloperTools"] = True
 pol["DisablePrivateBrowsing"] = True
 pol["BlockAboutConfig"] = True

@@ -4,6 +4,10 @@
       "shorts-sperre@pfeilschifter.local": {
         "installation_mode": "force_installed",
         "install_url": "file:///C:/ProgramData/ShortsSperre/shorts-sperre.xpi"
+      },
+      "*": {
+        "installation_mode": "blocked",
+        "blocked_install_message": "Erweiterungen sind auf diesem PC gesperrt."
       }
     },
     "DisableDeveloperTools": true,
