@@ -2,3 +2,4 @@
 *.xpi
 __pycache__/
 _metadata/
+extension/mascot.png

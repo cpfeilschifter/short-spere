@@ -3,16 +3,23 @@
 <head>
 <meta charset="utf-8">
 <title>Shorts gesperrt</title>
-<style>
-  body { font: 18px system-ui, sans-serif; display: grid; place-items: center; height: 100vh; margin: 0; background: #f6f6f6; color: #222; }
-  div { text-align: center; }
-  a { color: #c00; }
-</style>
+<link rel="stylesheet" href="fun.css">
 </head>
 <body>
-  <div>
-    <h1>🚫 Shorts sind gesperrt</h1>
-    <p><a href="https://www.youtube.com/">Zurück zu YouTube</a></p>
-  </div>
+  <div class="floaters" aria-hidden="true"></div>
+  <main class="card">
+    <div class="mascot">🩳</div>
+    <h1>Shorts? Nö!</h1>
+    <p class="sub">Hier gibt’s nur lange Hosen 👖 – Shorts sind auf diesem PC gesperrt.<br>Normale Videos gehen aber weiterhin.</p>
+
+    <div class="box"><h2>Idee statt Endlos-Scrollen</h2><p id="idea"></p></div>
+    <div class="box"><h2>Witz des Moments</h2><p id="joke"></p></div>
+
+    <div class="btns">
+      <button id="again">🎲 Neue Idee</button>
+      <a class="btn ghost" href="https://www.youtube.com/">▶️ Zurück zu YouTube</a>
+    </div>
+  </main>
+  <script src="fun.js"></script>
 </body>
 </html>
